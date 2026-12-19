@@ -23,3 +23,13 @@ wearable-sensor-time-series-dl/
 ├── notebooks/       # Cleaned Jupyter Notebooks (.ipynb) or HTML reports
 ├── visuals/         # Loss curves, actual vs. predicted plots, metric comparisons
 └── requirements.txt # Python dependencies
+```
+
+## 🛠️ Tech Stack & Libraries
+- **Language:** Python
+- **Deep Learning:** `keras` / `tensorflow`
+- **Data Processing:** `pandas`, `numpy`, `scikit-learn`
+- **Visualization:** `matplotlib`, `seaborn`
+
+---
+*Author: **Senanur Odabaş** — For inquiries or collaboration, reach out via [Email](mailto:senanurodabs@gmail.com) or connect on LinkedIn.*
